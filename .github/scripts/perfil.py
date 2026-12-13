@@ -172,7 +172,7 @@ def terminal():
     save("terminal.svg", svg(W, H, head + body, "Terminal: Víctor Santamaría, Lima, Perú. Estudia Diseño y Desarrollo de Software en Tecsup, 4.º ciclo terminado. Le gusta el backend, las bases de datos, las APIs REST y automatizar en Linux. Logros: Scrum Master en GastroMind, KATIVA en uso, CLAYCOUNTER IoT y LEAD Tecsup."))
 
 
-# ---------- 3. stack (lista personalizada) ----------
+# ---------- 3. stack (chips por categoría) ----------
 STACK = [
     ("Lenguajes", TEAL, ["Java", "Kotlin", "Python", "TypeScript", "JavaScript", "PHP", "SQL"]),
     ("Backend", SKY, ["Spring Boot", "Django", "Laravel", "API REST", "JWT"]),
@@ -188,23 +188,23 @@ STACK = [
 
 
 def stack():
-    W, RH, top = 1200, 44, 120
-    H = top + len(STACK) * RH + 40
-    body = f"""<rect width="{W}" height="{H}" rx="18" fill="{BG}" stroke="{LINE}"/>
-    <rect class="sweep" x="0" y="0" width="300" height="{H}" fill="url(#beam)"/>
-    <text x="40" y="78" font-family="{MONO}" font-size="56" font-weight="300" fill="{TXT}">02</text>
-    <text x="128" y="72" font-family="{MONO}" font-size="16" letter-spacing="7" fill="{TXT}">STACK</text>
-    <line class="grow" x1="230" y1="66" x2="1030" y2="66" stroke="{MUTED}" stroke-opacity=".6"/>
-    <text x="1160" y="71" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="1" fill="{MUTED}">~/02-stack</text>
-    <line x1="232" y1="{top-24}" x2="232" y2="{top + len(STACK)*RH - 18}" stroke="{LINE}" stroke-width="2"/>
-    <line x1="40" y1="{H-20}" x2="{W-40}" y2="{H-20}" stroke="{LINE}"/>"""
+    W, colw, gap = 1200, 588, 24
+    body, yy, d = "", [0, 0], 0.1
     for i, (name, color, items) in enumerate(STACK):
-        y = top + i * RH; d = .15 + i * .1
-        sep = f'<tspan fill="{MUTED}"> · </tspan>'
-        txt = sep.join(f'<tspan fill="{TXT}">{esc(t)}</tspan>' for t in items)
-        body += (f'<g class="in" style="animation-delay:{d:.2f}s">'
-                 f'<text x="40" y="{y}" font-family="{MONO}" font-size="15" letter-spacing="3" fill="{color}">{esc(name.upper())}</text>'
-                 f'<text x="262" y="{y}" font-family="{MONO}" font-size="20">{txt}</text></g>')
+        col = 0 if yy[0] <= yy[1] else 1
+        x0, y0 = col * (colw + gap), yy[col]
+        # calcular filas de chips
+        cx, cy, chips = x0 + 22, y0 + 52, ""
+        for it in items:
+            w = tw(it, 16, bold=True) + 34
+            if cx + w > x0 + colw - 20:
+                cx, cy = x0 + 22, cy + CH + 10
+            c, _ = chip(cx, cy, it, color, d); chips += c; d += 0.05
+            cx += w + 9
+        h = cy - y0 + CH + 22
+        body += card(x0 + 1, y0 + 1, colw - 2, h, color, .35) + label(x0 + 22, y0 + 34, name, color) + chips
+        yy[col] += h + 16
+    H = max(yy) - 14
     save("stack.svg", svg(W, H, body, "Stack: " + ". ".join(f"{n}: {', '.join(i)}" for n, _, i in STACK)))
 
 

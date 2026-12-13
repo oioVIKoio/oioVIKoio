@@ -10,7 +10,7 @@
 
 </div>
 
-<br/>
+## Stack tecnológico
 
 <div align="center">
   <img src="./assets/stack.svg" alt="Stack. Lenguajes: Java, Kotlin, Python, TypeScript, JavaScript, PHP, SQL. Backend: Spring Boot, Django, Laravel, API REST, JWT. Móvil: Jetpack Compose, MVVM, Room, Coroutines/Flow. Web: HTML, CSS, Bootstrap, Tailwind. Datos: PostgreSQL, MySQL, MariaDB, Oracle, SQLite. Calidad: JUnit, Mockito, JMeter, SonarQube, GitHub Actions. Infra: Docker, Docker Compose, AWS. IA: Claude Code, OpenCode, llama.cpp, Qwen local. Terminal: CachyOS, Hyprland, kitty, zsh, Neovim, scripts bash. Tooling: Git, IntelliJ IDEA, Android Studio, Postman, Obsidian." width="100%"/>
