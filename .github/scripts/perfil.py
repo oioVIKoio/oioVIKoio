@@ -296,7 +296,7 @@ def estadisticas():
     W, H = 1200, 250
     nums = [("Contribuciones", cal["totalContributions"], "en el último año", TEAL),
             ("Commits", cc["totalCommitContributions"], "este año", SKY),
-            ("Racha", racha, f"{'día' if racha == 1 else 'días'} · mejor: {mejor}", AMBER),
+            ("Mejor racha", mejor, f"{'día seguido' if mejor == 1 else 'días seguidos'} · actual: {racha}", AMBER),
             ("Repos públicos", u["repositories"]["totalCount"], f"{u['followers']['totalCount']} seguidores", VIOLET)]
     body = ""
     for i, (lab, n, sub, c) in enumerate(nums):
