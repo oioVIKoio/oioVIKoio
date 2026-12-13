@@ -296,7 +296,7 @@ def estadisticas():
     W, H = 1200, 250
     nums = [("Contribuciones", cal["totalContributions"], "en el último año", TEAL),
             ("Commits", cc["totalCommitContributions"], "este año", SKY),
-            ("Racha", racha, f"días · mejor: {mejor}", AMBER),
+            ("Racha", racha, f"{'día' if racha == 1 else 'días'} · mejor: {mejor}", AMBER),
             ("Repos públicos", u["repositories"]["totalCount"], f"{u['followers']['totalCount']} seguidores", VIOLET)]
     body = ""
     for i, (lab, n, sub, c) in enumerate(nums):
@@ -312,7 +312,7 @@ def estadisticas():
         body += f'<rect x="{lx+150}" y="{y+3}" width="{W-lx-260}" height="12" rx="6" fill="{LINE}"/>'
         body += f'<rect class="grow" style="animation-delay:{.2+i*.1:.1f}s" x="{lx+150}" y="{y+3}" width="{bw:.0f}" height="12" rx="6" fill="{c}"/>'
         body += f'<text x="{W-30}" y="{y+14}" text-anchor="end" font-family="{MONO}" font-size="13" fill="{MUTED}">{pct:.1f}%</text>'
-    save("estadisticas.svg", svg(W, H, body, f"Estadísticas: {cal['totalContributions']} contribuciones en el último año, {cc['totalCommitContributions']} commits, racha de {racha} días. Lenguajes: " + ", ".join(f"{n} {s/tot*100:.0f}%" for n, s in top)))
+    save("estadisticas.svg", svg(W, H, body, f"Estadísticas: {cal['totalContributions']} contribuciones en el último año, {cc['totalCommitContributions']} commits, racha de {racha} {'día' if racha == 1 else 'días'}. Lenguajes: " + ", ".join(f"{n} {s/tot*100:.0f}%" for n, s in top)))
 
     # mapa de contribuciones
     weeks = cal["weeks"]; cs, g = 17, 4
