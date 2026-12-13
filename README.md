@@ -10,10 +10,10 @@
 
 </div>
 
-## Stack tecnológico
+<br/>
 
 <div align="center">
-  <img src="./assets/stack.svg" alt="Backend: Java, Spring Boot, Python, Django, PHP, Laravel, API REST. Móvil: Kotlin, Jetpack Compose, MVVM, Room. Bases de datos: PostgreSQL, MySQL, MariaDB, Oracle. Frontend: HTML, CSS, JavaScript, TypeScript, Bootstrap, Tailwind CSS. DevOps y calidad: Docker, AWS, GitHub Actions, JUnit, JMeter, SonarQube. Entorno: Linux, Neovim, Git, IntelliJ IDEA, VS Code, Postman." width="100%"/>
+  <img src="./assets/stack.svg" alt="Stack. Lenguajes: Java, Kotlin, Python, TypeScript, JavaScript, PHP, SQL. Backend: Spring Boot, Django, Laravel, API REST, JWT. Móvil: Jetpack Compose, MVVM, Room, Coroutines/Flow. Web: HTML, CSS, Bootstrap, Tailwind. Datos: PostgreSQL, MySQL, MariaDB, Oracle, SQLite. Calidad: JUnit, Mockito, JMeter, SonarQube, GitHub Actions. Infra: Docker, Docker Compose, AWS. IA: Claude Code, OpenCode, llama.cpp, Qwen local. Terminal: CachyOS, Hyprland, kitty, zsh, Neovim, scripts bash. Tooling: Git, IntelliJ IDEA, Android Studio, Postman, Obsidian." width="100%"/>
 </div>
 
 ## Proyectos
@@ -46,10 +46,43 @@
 
 ## Contacto
 
+<table>
+<tr>
+<td width="36%" valign="top">
+
+### 🤝 Colaboración
+
+Estoy abierto a colaborar en:
+
+- Prácticas preprofesionales de desarrollo
+- APIs REST con Spring Boot o Django
+- Apps Android con Kotlin y Jetpack Compose
+- Bases de datos y automatización con scripts e IA
+
+</td>
+<td width="28%" align="center">
+  <img src="./assets/colaboracion.svg" alt="Colaboración: backend, móvil y construir en equipo" width="100%"/>
+</td>
+<td width="36%" align="center" valign="top">
+
+### 📫 Contacto
+
+<a href="https://www.linkedin.com/in/victor-santamaria-fabian"><img src="https://img.shields.io/badge/LINKEDIN-VICTOR--SANTAMARIA-0A66C2?style=for-the-badge&labelColor=4b5563" alt="LinkedIn: Víctor Santamaría"/></a>
+<br/><br/>
+<a href="https://github.com/oioVIKoio"><img src="https://img.shields.io/badge/GITHUB-OIOVIKOIO-2dd4bf?style=for-the-badge&labelColor=4b5563" alt="GitHub: oioVIKoio"/></a>
+
+</td>
+</tr>
+</table>
+
 <div align="center">
-  <img src="./assets/contacto.svg" alt="¿Armamos algo juntos? Abierto a prácticas preprofesionales y proyectos." width="100%"/>
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/victor-santamaria-fabian"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn: Víctor Santamaría" height="70"/></a>
-  &nbsp;
-  <a href="https://github.com/oioVIKoio"><img src="./assets/contacto-github.svg" alt="GitHub: oioVIKoio" height="70"/></a>
+
+<img src="./assets/lineas.svg" alt="" width="100%"/>
+
+⚡ Construyendo backends, apps y automatizaciones, un proyecto a la vez.
+
+¡Marca con una estrella ⭐ los repositorios que te sirvan!
+
+<img src="./assets/ola.svg" alt="" width="100%"/>
+
 </div>

@@ -172,35 +172,39 @@ def terminal():
     save("terminal.svg", svg(W, H, head + body, "Terminal: Víctor Santamaría, Lima, Perú. Estudia Diseño y Desarrollo de Software en Tecsup, 4.º ciclo terminado. Le gusta el backend, las bases de datos, las APIs REST y automatizar en Linux. Logros: Scrum Master en GastroMind, KATIVA en uso, CLAYCOUNTER IoT y LEAD Tecsup."))
 
 
-# ---------- 3. stack ----------
+# ---------- 3. stack (lista personalizada) ----------
 STACK = [
-    ("Backend", TEAL, ["Java", "Spring Boot", "Python", "Django", "PHP", "Laravel", "API REST"]),
-    ("Móvil", SKY, ["Kotlin", "Jetpack Compose", "MVVM", "Room"]),
-    ("Bases de datos", AMBER, ["PostgreSQL", "MySQL", "MariaDB", "Oracle"]),
-    ("Frontend", VIOLET, ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Tailwind CSS"]),
-    ("DevOps y calidad", LIME, ["Docker", "AWS", "GitHub Actions", "JUnit", "JMeter", "SonarQube"]),
-    ("Entorno", CORAL, ["Linux · CachyOS", "Neovim", "Git", "IntelliJ IDEA", "VS Code", "Postman"]),
+    ("Lenguajes", TEAL, ["Java", "Kotlin", "Python", "TypeScript", "JavaScript", "PHP", "SQL"]),
+    ("Backend", SKY, ["Spring Boot", "Django", "Laravel", "API REST", "JWT"]),
+    ("Móvil", LIME, ["Jetpack Compose", "MVVM", "Room", "Coroutines / Flow"]),
+    ("Web", VIOLET, ["HTML", "CSS", "Bootstrap", "Tailwind"]),
+    ("Datos", AMBER, ["PostgreSQL", "MySQL", "MariaDB", "Oracle", "SQLite"]),
+    ("Calidad", CORAL, ["JUnit", "Mockito", "JMeter", "SonarQube", "GitHub Actions"]),
+    ("Infra", SKY, ["Docker", "Docker Compose", "AWS"]),
+    ("IA", VIOLET, ["Claude Code", "OpenCode", "llama.cpp", "Qwen local"]),
+    ("Terminal", LIME, ["CachyOS", "Hyprland", "kitty", "zsh", "Neovim", "scripts bash"]),
+    ("Tooling", TEAL, ["Git", "IntelliJ IDEA", "Android Studio", "Postman", "Obsidian"]),
 ]
 
 
 def stack():
-    W, colw, gap = 1200, 588, 24
-    body, yy, d = "", [0, 0], 0.1
+    W, RH, top = 1200, 44, 120
+    H = top + len(STACK) * RH + 40
+    body = f"""<rect width="{W}" height="{H}" rx="18" fill="{BG}" stroke="{LINE}"/>
+    <rect class="sweep" x="0" y="0" width="300" height="{H}" fill="url(#beam)"/>
+    <text x="40" y="78" font-family="{MONO}" font-size="56" font-weight="300" fill="{TXT}">02</text>
+    <text x="128" y="72" font-family="{MONO}" font-size="16" letter-spacing="7" fill="{TXT}">STACK</text>
+    <line class="grow" x1="230" y1="66" x2="1030" y2="66" stroke="{MUTED}" stroke-opacity=".6"/>
+    <text x="1160" y="71" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="1" fill="{MUTED}">~/02-stack</text>
+    <line x1="232" y1="{top-24}" x2="232" y2="{top + len(STACK)*RH - 18}" stroke="{LINE}" stroke-width="2"/>
+    <line x1="40" y1="{H-20}" x2="{W-40}" y2="{H-20}" stroke="{LINE}"/>"""
     for i, (name, color, items) in enumerate(STACK):
-        col = i % 2
-        x0, y0 = col * (colw + gap), yy[col]
-        # calcular filas de chips
-        cx, cy, chips = x0 + 22, y0 + 52, ""
-        for it in items:
-            w = tw(it, 16, bold=True) + 34
-            if cx + w > x0 + colw - 20:
-                cx, cy = x0 + 22, cy + CH + 10
-            c, _ = chip(cx, cy, it, color, d); chips += c; d += 0.05
-            cx += w + 9
-        h = cy - y0 + CH + 22
-        body += card(x0 + 1, y0 + 1, colw - 2, h, color, .35) + label(x0 + 22, y0 + 34, name, color) + chips
-        yy[col] += h + 16
-    H = max(yy) - 14
+        y = top + i * RH; d = .15 + i * .1
+        sep = f'<tspan fill="{MUTED}"> · </tspan>'
+        txt = sep.join(f'<tspan fill="{TXT}">{esc(t)}</tspan>' for t in items)
+        body += (f'<g class="in" style="animation-delay:{d:.2f}s">'
+                 f'<text x="40" y="{y}" font-family="{MONO}" font-size="15" letter-spacing="3" fill="{color}">{esc(name.upper())}</text>'
+                 f'<text x="262" y="{y}" font-family="{MONO}" font-size="20">{txt}</text></g>')
     save("stack.svg", svg(W, H, body, "Stack: " + ". ".join(f"{n}: {', '.join(i)}" for n, _, i in STACK)))
 
 
@@ -237,28 +241,41 @@ def proyecto(fname, title, pill, color, desc, tags):
     save(fname, svg(W, H, body, f"{title} ({pill.lower()}): {' '.join(desc)} Stack: {', '.join(tags)}."))
 
 
-# ---------- 5. contacto ----------
-def contacto():
-    W, H = 1200, 210
-    dots = "".join(f'<circle class="pulse" style="animation-delay:{i*.3:.1f}s" cx="{x}" cy="{y}" r="4" fill="{TEAL}"/>'
-                   for i, (x, y) in enumerate([(960, 60), (1010, 110), (1070, 70), (1120, 130), (1040, 150)]))
-    body = f"""{card(1, 1, W-2, H-2, TEAL, .45, 18)}
-    <rect class="sweep" x="0" y="0" width="300" height="{H}" fill="url(#beam)"/>
-    <polyline points="960,60 1010,110 1070,70 1120,130 1040,150 1010,110" fill="none" stroke="{TEAL}" stroke-opacity=".35" stroke-dasharray="4 5"/>{dots}
-    {label(50, 62, "Abierto a prácticas y proyectos", LIME)}
-    <text class="in" x="48" y="128" font-family="{SANS}" font-size="48" font-weight="800" fill="{TXT}">¿Armamos algo <tspan fill="{TEAL}">juntos?</tspan></text>
-    <text class="in" style="animation-delay:.3s" x="50" y="172" font-family="{SANS}" font-size="20" fill="{MUTED}">Prácticas, proyectos en equipo o una idea que quieras sacar adelante: escríbeme.</text>"""
-    save("contacto.svg", svg(W, H, body, "¿Armamos algo juntos? Abierto a prácticas preprofesionales y proyectos."))
+# ---------- 5. colaboración y pie ----------
+def colaboracion():
+    W, H = 400, 520
+    body = f"""<defs>
+      <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+      <radialGradient id="o1"><stop offset="0" stop-color="{TEAL}"/><stop offset=".45" stop-color="{TEAL}" stop-opacity=".55"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/></radialGradient>
+      <radialGradient id="o2"><stop offset="0" stop-color="{VIOLET}"/><stop offset=".45" stop-color="{VIOLET}" stop-opacity=".55"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></radialGradient>
+      <radialGradient id="mid"><stop offset="0" stop-color="{SKY}" stop-opacity=".35"/><stop offset="1" stop-color="{SKY}" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="{W}" height="{H}" rx="10" fill="url(#cbg)"/>
+    <circle cx="200" cy="190" r="70" fill="url(#mid)"/>
+    <circle cx="200" cy="190" r="62" fill="none" stroke="{SKY}" stroke-opacity=".25" stroke-dasharray="3 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 200 190" to="360 200 190" dur="30s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="190" r="40" fill="none" stroke="{TEAL}" stroke-opacity=".2"/>
+    <circle cx="95" cy="190" r="42" fill="url(#o1)"><animate attributeName="cx" values="95;120;95" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="305" cy="190" r="42" fill="url(#o2)"><animate attributeName="cx" values="305;280;305" dur="5s" repeatCount="indefinite"/></circle>
+    <path d="M118 190 Q160 150 200 190 T282 190" fill="none" stroke="{SKY}" stroke-opacity=".5" stroke-dasharray="4 5">
+      <animate attributeName="stroke-dashoffset" values="0;-36" dur="2s" repeatCount="indefinite"/></path>
+    <text x="200" y="360" text-anchor="middle" font-family="Georgia,'DejaVu Serif',serif" font-size="25" font-weight="700" letter-spacing="3" fill="{TXT}">COLABORACIÓN</text>
+    <text x="200" y="392" text-anchor="middle" font-family="Georgia,'DejaVu Serif',serif" font-size="14" fill="{MUTED}">backend · móvil · construir en equipo</text>
+    <text class="pulse" x="200" y="440" text-anchor="middle" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{TEAL}">CONECTEMOS →</text>"""
+    save("colaboracion.svg", svg(W, H, body, "Colaboración: backend, móvil y construir en equipo. Conectemos."))
 
 
-def boton(fname, texto, sub, color, icon):
-    W, H = 340, 72
-    body = f"""{card(1, 1, W-2, H-2, color, .6, 14)}
-    <circle cx="38" cy="36" r="20" fill="{color}" fill-opacity=".15" stroke="{color}" stroke-opacity=".6"/>
-    <text x="38" y="42" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="800" fill="{color}">{icon}</text>
-    <text x="70" y="31" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{color}">{esc(sub)}</text>
-    <text x="70" y="54" font-family="{SANS}" font-size="18" font-weight="600" fill="{TXT}">{esc(texto)}</text>"""
-    save(fname, svg(W, H, body, f"{sub}: {texto}"))
+def pie():
+    W = 1200
+    lineas = f"""<rect x="0" y="6" width="{W}" height="4" rx="2" fill="{LINE}"/><rect x="0" y="6" width="120" height="4" rx="2" fill="{TEAL}">
+      <animate attributeName="x" values="0;1080;0" dur="9s" repeatCount="indefinite"/></rect>
+    <rect x="0" y="22" width="{W}" height="4" rx="2" fill="{LINE}"/><rect x="540" y="22" width="120" height="4" rx="2" fill="{VIOLET}">
+      <animate attributeName="x" values="1080;0;1080" dur="11s" repeatCount="indefinite"/></rect>"""
+    save("lineas.svg", svg(W, 32, lineas, "Separador"))
+    ola = f"""<defs><linearGradient id="ola" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{TEAL}"/><stop offset=".55" stop-color="#5b6b8c"/><stop offset="1" stop-color="{CORAL}"/></linearGradient></defs>
+    <path fill="url(#ola)" fill-opacity=".85" d="M0 50 Q300 10 600 35 T1200 20 V110 H0 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 50 Q300 10 600 35 T1200 20 V110 H0 Z;M0 35 Q300 60 600 30 T1200 40 V110 H0 Z;M0 50 Q300 10 600 35 T1200 20 V110 H0 Z"/></path>"""
+    save("ola.svg", svg(W, 110, ola, "Ola de cierre"))
 
 
 # ---------- 6. estadísticas y actividad (API de GitHub) ----------
@@ -339,10 +356,8 @@ def estadisticas():
 
 
 if __name__ == "__main__":
-    portada(); banner(); terminal(); stack(); contacto()
+    portada(); banner(); terminal(); stack(); colaboracion(); pie()
     for p in PROYECTOS: proyecto(*p)
-    boton("contacto-linkedin.svg", "Víctor Santamaría", "LINKEDIN", SKY, "in")
-    boton("contacto-github.svg", "oioVIKoio", "GITHUB", TEAL, "⌥")
     if TOKEN:
         estadisticas()
     else:
