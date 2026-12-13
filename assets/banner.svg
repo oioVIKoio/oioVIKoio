@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Víctor Santamaría, desarrollador backend junior. Java, Spring Boot, Python, Django, Kotlin y PostgreSQL. Lima, Perú."><title>Víctor Santamaría, desarrollador backend junior. Java, Spring Boot, Python, Django, Kotlin y PostgreSQL. Lima, Perú.</title><defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/><stop offset=".5" stop-color="#2dd4bf" stop-opacity=".12"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient></defs><style>
+ .in { opacity: 0; animation: in .7s ease-out forwards; }
+ .blink { animation: blink 1s steps(1) infinite; }
+ .pulse { animation: pulse 2.4s ease-in-out infinite; }
+ .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.3s cubic-bezier(.2,.7,.2,1) forwards; }
+ .sweep { animation: sweep 6s ease-in-out infinite; }
+ @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+ @keyframes blink { 50% { opacity: 0; } }
+ @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+ @keyframes grow { to { transform: scaleX(1); } }
+ @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1400px); } }
+ @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .in { opacity: 1; } .grow { transform: none; } }
+.type { overflow: hidden; }
+ .caret { animation: blink 1s steps(1) infinite; }
+ .reveal { clip-path: inset(0 100% 0 0); animation: reveal 1.6s steps(28) .5s forwards; }
+ @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
+ @media (prefers-reduced-motion: reduce) { .reveal { clip-path: none; } }</style>
+    <rect width="1200" height="340" rx="18" fill="#0a0f14"/>
+    <g stroke="#2dd4bf" stroke-opacity=".06"><line x1="0" y1="0" x2="0" y2="340"/><line x1="40" y1="0" x2="40" y2="340"/><line x1="80" y1="0" x2="80" y2="340"/><line x1="120" y1="0" x2="120" y2="340"/><line x1="160" y1="0" x2="160" y2="340"/><line x1="200" y1="0" x2="200" y2="340"/><line x1="240" y1="0" x2="240" y2="340"/><line x1="280" y1="0" x2="280" y2="340"/><line x1="320" y1="0" x2="320" y2="340"/><line x1="360" y1="0" x2="360" y2="340"/><line x1="400" y1="0" x2="400" y2="340"/><line x1="440" y1="0" x2="440" y2="340"/><line x1="480" y1="0" x2="480" y2="340"/><line x1="520" y1="0" x2="520" y2="340"/><line x1="560" y1="0" x2="560" y2="340"/><line x1="600" y1="0" x2="600" y2="340"/><line x1="640" y1="0" x2="640" y2="340"/><line x1="680" y1="0" x2="680" y2="340"/><line x1="720" y1="0" x2="720" y2="340"/><line x1="760" y1="0" x2="760" y2="340"/><line x1="800" y1="0" x2="800" y2="340"/><line x1="840" y1="0" x2="840" y2="340"/><line x1="880" y1="0" x2="880" y2="340"/><line x1="920" y1="0" x2="920" y2="340"/><line x1="960" y1="0" x2="960" y2="340"/><line x1="1000" y1="0" x2="1000" y2="340"/><line x1="1040" y1="0" x2="1040" y2="340"/><line x1="1080" y1="0" x2="1080" y2="340"/><line x1="1120" y1="0" x2="1120" y2="340"/><line x1="1160" y1="0" x2="1160" y2="340"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="40" x2="1200" y2="40"/><line x1="0" y1="80" x2="1200" y2="80"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="160" x2="1200" y2="160"/><line x1="0" y1="200" x2="1200" y2="200"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="280" x2="1200" y2="280"/><line x1="0" y1="320" x2="1200" y2="320"/></g>
+    <rect class="sweep" x="0" y="0" width="300" height="340" fill="url(#beam)"/>
+    <rect x="0" y="337" width="1200" height="3" fill="url(#acc)"/>
+    <text class="in" x="70" y="92" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="15" fill="#2dd4bf">~/oioVIKoio $ cat perfil</text>
+    <text class="in" style="animation-delay:.2s" x="68" y="160" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="800" fill="#e6edf3">Víctor Santamaría</text>
+    <g class="reveal"><text x="70" y="208" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="600" fill="url(#acc)">Desarrollador backend junior</text></g>
+    <rect class="caret" x="452" y="190" width="11" height="22" fill="#2dd4bf"/>
+    <g class="in" style="animation-delay:1.20s"><rect x="70" y="250" width="59" height="30" rx="15" fill="#2dd4bf" fill-opacity=".08" stroke="#2dd4bf" stroke-opacity=".55"/><text x="100" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Java</text></g><g class="in" style="animation-delay:1.32s"><rect x="139.2" y="250" width="114" height="30" rx="15" fill="#38bdf8" fill-opacity=".08" stroke="#38bdf8" stroke-opacity=".55"/><text x="196" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Spring Boot</text></g><g class="in" style="animation-delay:1.44s"><rect x="263.0" y="250" width="75" height="30" rx="15" fill="#fbbf24" fill-opacity=".08" stroke="#fbbf24" stroke-opacity=".55"/><text x="300" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Python</text></g><g class="in" style="animation-delay:1.56s"><rect x="347.8" y="250" width="75" height="30" rx="15" fill="#a3e635" fill-opacity=".08" stroke="#a3e635" stroke-opacity=".55"/><text x="385" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Django</text></g><g class="in" style="animation-delay:1.68s"><rect x="432.6" y="250" width="75" height="30" rx="15" fill="#a78bfa" fill-opacity=".08" stroke="#a78bfa" stroke-opacity=".55"/><text x="470" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Kotlin</text></g><g class="in" style="animation-delay:1.80s"><rect x="517.4" y="250" width="106" height="30" rx="15" fill="#fb7185" fill-opacity=".08" stroke="#fb7185" stroke-opacity=".55"/><text x="570" y="270" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">PostgreSQL</text></g>
+    <g class="in" style="animation-delay:.6s">
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e6edf3" text-anchor="middle">
+      <rect x="800" y="70" width="120" height="56" rx="12" fill="#0d141b" stroke="#38bdf8"/><text x="860" y="103">App móvil</text>
+      <rect x="800" y="214" width="120" height="56" rx="12" fill="#0d141b" stroke="#a78bfa"/><text x="860" y="247">Web</text>
+      <rect x="975" y="142" width="100" height="56" rx="12" fill="#0d141b" stroke="#2dd4bf" stroke-width="1.6"/><text x="1025" y="167" fill="#2dd4bf" font-weight="700">API</text><text x="1025" y="185" font-size="10" fill="#7d8b99">REST · JWT</text>
+      <g transform="translate(1110,138)"><path d="M0 10 v44 a32 10 0 0 0 64 0 v-44" fill="#0d141b" stroke="#fbbf24"/><ellipse cx="32" cy="10" rx="32" ry="10" fill="#0d141b" stroke="#fbbf24"/><text x="32" y="44" font-size="12">BD</text></g>
+    </g>
+    <g fill="none" stroke="#1b2732" stroke-width="2" stroke-dasharray="4 6">
+      <path id="p1" d="M920 98 C950 98 950 160 975 160"/><path id="p2" d="M920 242 C950 242 950 180 975 180"/><path id="p3" d="M1075 170 L1110 170"/>
+    </g>
+    <circle r="4" fill="#38bdf8"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+    <circle r="4" fill="#a78bfa"><animateMotion dur="2.6s" begin="-0.8s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+    <circle r="4" fill="#fbbf24"><animateMotion dur="1.4s" begin="-0.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle></g>
+    <text x="1130" y="318" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#7d8b99">Lima, Perú</text>
+    <circle class="pulse" cx="1145" cy="314" r="4" fill="#a3e635"/></svg>

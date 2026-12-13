@@ -1,97 +1,56 @@
 <div align="center">
 
-# Hola, soy Víctor Santamaría 👋
+<img src="./assets/portada.svg" alt="Portada: dos manos en pixel art alrededor de una ventana PROJECT.EXE" width="100%"/>
 
-### Desarrollador de software en formación
+<img src="./assets/banner.svg" alt="Víctor Santamaría, desarrollador backend junior. Java, Spring Boot, Python, Django, Kotlin y PostgreSQL. Lima, Perú." width="100%"/>
 
-**Backend · Bases de datos · Desarrollo móvil**
+<br/><br/>
 
-<p>
-  Estudiante de <strong>Diseño y Desarrollo de Software en Tecsup</strong>, Perú.<br>
-  Me gusta transformar problemas en aplicaciones útiles y entender cómo se conectan<br>
-  la lógica, los datos y la experiencia de quien usa el software.
-</p>
+<img src="./assets/terminal.svg" alt="Terminal: Víctor Santamaría, estudiante de Diseño y Desarrollo de Software en Tecsup. Le gusta el backend, las bases de datos, las APIs REST y automatizar en Linux." width="85%"/>
 
 </div>
 
----
+## Stack tecnológico
 
-## 👨‍💻 Sobre mí
+<div align="center">
+  <img src="./assets/stack.svg" alt="Backend: Java, Spring Boot, Python, Django, PHP, Laravel, API REST. Móvil: Kotlin, Jetpack Compose, MVVM, Room. Bases de datos: PostgreSQL, MySQL, MariaDB, Oracle. Frontend: HTML, CSS, JavaScript, TypeScript, Bootstrap, Tailwind CSS. DevOps y calidad: Docker, AWS, GitHub Actions, JUnit, JMeter, SonarQube. Entorno: Linux, Neovim, Git, IntelliJ IDEA, VS Code, Postman." width="100%"/>
+</div>
 
-- 🔧 Me interesa especialmente el desarrollo **backend**, la arquitectura de aplicaciones y las **bases de datos**.
-- 📱 También construyo interfaces y aplicaciones Android con **Kotlin y Jetpack Compose**.
-- 🧠 Profundizo en Kotlin, estructuras de datos y buenas prácticas de desarrollo.
-- 🐧 Trabajo principalmente en Linux y disfruto aprender cómo funcionan mis herramientas.
-
-## 🎓 Educación
-
-**Tecsup — Diseño y Desarrollo de Software**  
-*Estudiante de 4.º ciclo*
-
-Mi formación combina programación, bases de datos, desarrollo web, aplicaciones empresariales y móviles. Actualmente trabajo con **Spring Boot, Django, Android y Arduino** en proyectos académicos.
-
-## 🛠️ Tecnologías
-
-### Lenguajes de programación
-
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,php,js&theme=dark" alt="Java, Kotlin, Python, PHP y JavaScript" />
-
-**Java · Kotlin · Python · PHP · JavaScript**
-
-### Marcado y estilos
-
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML5 y CSS3" />
-
-**HTML5 · CSS3**
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=bootstrap,react,angular&theme=dark" alt="Bootstrap, React y Angular" />
-
-**Bootstrap · React · Angular**  
-<sub>He trabajado con Bootstrap y Angular; React forma parte de las tecnologías que estoy explorando.</sub>
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=spring,django,laravel&theme=dark" alt="Spring Boot, Django y Laravel" />
-
-**Spring Boot · Django · Laravel**
-
-### Desarrollo móvil
-
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Kotlin y Android Studio" />
-
-**Kotlin · Android · Jetpack Compose**
-
-### Bases de datos
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark" alt="MySQL, MongoDB y SQLite" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle Database" width="48" height="48" />
-
-**MySQL / MariaDB · Oracle Database · MongoDB · SQLite**
-
-### Herramientas y entorno
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,idea,vscode,postman&theme=dark" alt="Git, GitHub, Docker, Linux, IntelliJ IDEA, VS Code y Postman" />
-
-**Git · GitHub · Docker · Linux · IntelliJ IDEA · VS Code · Postman**
-
-## 📊 Actividad en GitHub
+## Proyectos
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=oioVIKoio&theme=ayu&border_radius=6" alt="Estadísticas de GitHub de Víctor" />
+  <a href="https://github.com/diegoz-netizen/GastroMind"><img src="./assets/proyecto-gastromind.svg" alt="GastroMind: plataforma B2B para restaurantes de costos, mermas e inventario por receta. Fui Scrum Master y dev backend." width="49%"/></a>
+  <a href="https://github.com/oioVIKoio/claycounter-aforo"><img src="./assets/proyecto-claycounter.svg" alt="CLAYCOUNTER: control de aforo con ESP32-CAM, OpenCV y app Android." width="49%"/></a>
+  <img src="./assets/proyecto-kativa.svg" alt="KATIVA: app Android de inventario, ventas y envíos para un negocio textil, en uso. Código privado." width="49%"/>
+  <a href="https://github.com/oioVIKoio?tab=repositories"><img src="./assets/proyecto-mas.svg" alt="Más proyectos: laboratorios y exámenes de Spring Boot, Django, Android y Oracle." width="49%"/></a>
 </p>
 
-### 🐍 Contribuciones
+## Estadísticas
+
+<div align="center">
+  <img src="./assets/estadisticas.svg" alt="Estadísticas de GitHub: contribuciones, commits, racha, repositorios y lenguajes más usados" width="100%"/>
+  <br/><br/>
+  <img src="./assets/actividad.svg" alt="Mapa de contribuciones del último año" width="100%"/>
+</div>
+
+### 🐍 La serpiente
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oioVIKoio/oioVIKoio/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oioVIKoio/oioVIKoio/output/github-contribution-grid-snake.svg" />
-  <img alt="Animación de contribuciones de Víctor" src="https://raw.githubusercontent.com/oioVIKoio/oioVIKoio/output/github-contribution-grid-snake.svg" />
+  <img alt="Serpiente de contribuciones de Víctor" src="https://raw.githubusercontent.com/oioVIKoio/oioVIKoio/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
----
+</div>
+
+## Contacto
 
 <div align="center">
-  <em>Aprendiendo, construyendo y mejorando un proyecto a la vez.</em>
+  <img src="./assets/contacto.svg" alt="¿Armamos algo juntos? Abierto a prácticas preprofesionales y proyectos." width="100%"/>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/victor-santamaria-fabian"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn: Víctor Santamaría" height="60"/></a>
+  &nbsp;
+  <a href="https://github.com/oioVIKoio"><img src="./assets/contacto-github.svg" alt="GitHub: oioVIKoio" height="60"/></a>
 </div>
