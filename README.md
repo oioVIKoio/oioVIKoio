@@ -49,7 +49,7 @@
 <div align="center">
   <img src="./assets/contacto.svg" alt="¿Armamos algo juntos? Abierto a prácticas preprofesionales y proyectos." width="100%"/>
   <br/><br/>
-  <a href="https://www.linkedin.com/in/victor-santamaria-fabian"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn: Víctor Santamaría" height="60"/></a>
+  <a href="https://www.linkedin.com/in/victor-santamaria-fabian"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn: Víctor Santamaría" height="70"/></a>
   &nbsp;
-  <a href="https://github.com/oioVIKoio"><img src="./assets/contacto-github.svg" alt="GitHub: oioVIKoio" height="60"/></a>
+  <a href="https://github.com/oioVIKoio"><img src="./assets/contacto-github.svg" alt="GitHub: oioVIKoio" height="70"/></a>
 </div>
