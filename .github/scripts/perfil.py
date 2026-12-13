@@ -212,9 +212,6 @@ PROYECTOS = [
     ("proyecto-kativa.svg", "KATIVA", "EN USO · CÓDIGO PRIVADO", LIME,
      ["App Android de inventario, ventas y envíos", "para un negocio textil. La usa a diario", "una clienta real."],
      ["Kotlin", "Compose", "Room", "JUnit"]),
-    ("proyecto-mas.svg", "Más proyectos", "LABS Y CURSOS", VIOLET,
-     ["Laboratorios y exámenes de Spring Boot,", "Django, Android y Oracle, hechos durante", "la carrera. Míralos en mis repositorios →"],
-     ["Spring Boot", "Django", "Android"]),
 ]
 
 

@@ -22,7 +22,6 @@
   <a href="https://github.com/diegoz-netizen/GastroMind"><img src="./assets/proyecto-gastromind.svg" alt="GastroMind: plataforma B2B para restaurantes de costos, mermas e inventario por receta. Fui Scrum Master y dev backend." width="49%"/></a>
   <a href="https://github.com/oioVIKoio/claycounter-aforo"><img src="./assets/proyecto-claycounter.svg" alt="CLAYCOUNTER: control de aforo con ESP32-CAM, OpenCV y app Android." width="49%"/></a>
   <img src="./assets/proyecto-kativa.svg" alt="KATIVA: app Android de inventario, ventas y envíos para un negocio textil, en uso. Código privado." width="49%"/>
-  <a href="https://github.com/oioVIKoio?tab=repositories"><img src="./assets/proyecto-mas.svg" alt="Más proyectos: laboratorios y exámenes de Spring Boot, Django, Android y Oracle." width="49%"/></a>
 </p>
 
 ## Estadísticas
